@@ -1,0 +1,9 @@
+D1|AI improves healthcare with data.
+D2|Healthcare data supports patient safety.
+D3|AI helps doctors analyze patient data.
+D4|Data science improves healthcare.
+D5|AI supports medical research.
+D6|Patient safety depends on careful data.
+D7|Doctors use AI for medical imaging.
+D8|Healthcare research uses data and AI.
+D9|AI AI improves healthcare healthcare healthcare.

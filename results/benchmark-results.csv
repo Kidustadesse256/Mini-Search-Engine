@@ -1,0 +1,11 @@
+documents,unique_terms,implementation,median_build_ms,median_lookup_batch_ms,query_term_lookups_or_comparisons,runs,warmups,lookup_repetitions
+100,416,HashMap,0.8006,0.5150,9,10,5,10000
+100,416,SortedArray,0.7442,1.5898,73,10,5,10000
+500,1366,HashMap,1.2647,0.3970,9,10,5,10000
+500,1366,SortedArray,2.0409,1.8400,85,10,5,10000
+1000,1866,HashMap,2.0049,0.3047,9,10,5,10000
+1000,1866,SortedArray,2.0245,2.1160,98,10,5,10000
+5000,5866,HashMap,7.1904,0.3154,9,10,5,10000
+5000,5866,SortedArray,7.1760,2.3996,112,10,5,10000
+10000,10866,HashMap,13.4061,0.3044,9,10,5,10000
+10000,10866,SortedArray,14.6780,2.3967,114,10,5,10000

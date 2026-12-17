@@ -1,0 +1,30 @@
+MINI SEARCH ENGINE - CORRECTNESS RESULTS
+Corpus: 9 controlled news-style documents; D9 tests repeated terms.
+Preprocessing: lowercase; punctuation -> spaces; whitespace tokenization.
+Matching: OR over unique query terms. Scoring: sum of TF. Tie-break: document ID ascending.
+
+PASS: All 9 documents load
+PASS: Tokenizer normalizes 'AI, Healthcare!'
+PASS: D9 repeated-term postings: ai=(D9,2), healthcare=(D9,3)
+PASS: Unknown term returns no postings
+PASS: Both indexes contain the same unique-term count
+PASS: Both implementations return identical ranked results for all fixed queries
+PASS: Expected patient safety ranking and tie handling
+PASS: Duplicate query terms do not double scores
+
+Unique terms in controlled corpus: 22
+
+Hand-checkable postings
+ai: [(D1,1), (D3,1), (D5,1), (D7,1), (D8,1), (D9,2)]
+data: [(D1,1), (D2,1), (D3,1), (D4,1), (D6,1), (D8,1)]
+healthcare: [(D1,1), (D2,1), (D4,1), (D8,1), (D9,3)]
+patient: [(D2,1), (D3,1), (D6,1)]
+safety: [(D2,1), (D6,1)]
+
+Fixed query output (HashMap and SortedArray were identical)
+patient safety -> [D2 score=2, D6 score=2, D3 score=1]
+healthcare -> [D9 score=3, D1 score=1, D2 score=1, D4 score=1, D8 score=1]
+ai data -> [D1 score=2, D3 score=2, D8 score=2, D9 score=2, D2 score=1, D4 score=1, D5 score=1, D6 score=1, D7 score=1]
+medical research -> [D5 score=2, D7 score=1, D8 score=1]
+nonexistent -> []
+patient patient -> [D2 score=1, D3 score=1, D6 score=1]
